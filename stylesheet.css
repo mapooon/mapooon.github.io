@@ -269,6 +269,7 @@ section h2 {
 
 .selected-publications .publication-item h3 {
     font-size: 1.4rem;
+    line-height: 1.0;
 }
 
 .publication-thumbnail {
