@@ -273,7 +273,7 @@ section h2 {
 }
 
 .publication-thumbnail {
-    width: 200px;
+    width: 360px;
     height: auto;
     display: block;
     border: 1.5px solid #111;
@@ -354,7 +354,7 @@ section h2 {
     
     .publication-thumbnail {
         width: 100%;
-        max-width: 300px;
+        max-width: 360px;
         margin: 0 auto 1rem;
     }
     
